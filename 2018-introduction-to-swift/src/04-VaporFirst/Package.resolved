@@ -177,8 +177,8 @@
         "repositoryURL": "https://github.com/apple/swift-nio-http2.git",
         "state": {
           "branch": null,
-          "revision": "61d1b44f6e4e118792be1cff88ee2bc0267c6f9a",
-          "version": "1.44.0"
+          "revision": "30efce726c37be82312b79e8126d3032cf7cd702",
+          "version": "1.47.0"
         }
       },
       {
